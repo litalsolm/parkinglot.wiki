@@ -13,7 +13,7 @@ _Status_ is an Enum that describes the status of the parking space: Free, Occupi
 ## Vehicle API
 
 - @GetMapping("/vehicles")
-Get a list of all the vehicles that have entered the parkinglot (also the ones that already left).
+Get a list of all the vehicles that have entered the parking lot (also the ones that already left).
 
 - @GetMapping("/vehicles/{id}")
 Get Vehicle object by its id
@@ -22,7 +22,7 @@ Get Vehicle object by its id
  Get cost of parking by vehicle id (assuming the vehicle has already exited)
  
 - @PostMapping("/vehicles/parking/{id_list}")
-  Add a new vehicle to the parkinglot in parking space(s) id_list. 
+  Add a new vehicle to the parking lot in parking space(s) id_list. 
    - Example 1: if a car just parked in parking space 10, we create a post request on http://localhost:8080/vehicles/parking/10, and we sent as an input body the Vehicle object:
 `  {"type": "Car"}`
     
@@ -33,9 +33,9 @@ Get Vehicle object by its id
   Update vehicle information by vehicle id, giving the updated Vehicle object in the input body.
   
 - @PutMapping("/vehicles/exit/{id}")
-  When a vehicle leaves the parkinglot and the parking space(s) it occupies are now free (id = vehicle id). In the output we can see the exit time and the cost of the parking.
+  When a vehicle leaves the parking lot and the parking space(s) it occupies are now free (id = vehicle id). In the output we can see the exit time and the cost of the parking.
 
-## Parkinglot API
+## Parking lot API
   
 -  @GetMapping("/parkinglot")
   Get all parking spaces
